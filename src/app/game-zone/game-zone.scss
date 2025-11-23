@@ -1,0 +1,39 @@
+:host {
+    display: block;
+    width: 100%;
+  }
+
+.flex-container {
+  display: flex;
+  height: 90dvh;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+aside {
+  width: 20%;
+  background-color: #1cf7ff7a;
+  padding: 10px;
+  box-sizing: border-box;
+  height: 100%;
+}
+.game-zone-container {
+  width: 60%;
+  height: 100%;
+  background-color: #024f527a;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+.morse-alphabet {
+  max-width: 60%;
+  height: auto;
+  background-color: rgb(159, 173, 255);
+}
+.difficulty-selector {
+  background-color: rgb(159, 255, 173);
+  width: 100%;
+  display: flex;
+  flex-direction: row-reverse;
+}
